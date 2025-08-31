@@ -1,0 +1,308 @@
+<!--
+  Barhi Cyber & Gift House - Home Page (single-file)
+  Instructions:
+  1) Save this file as index.html (or home.html) and open in a browser to preview.
+  2) Replace images in the images/ folder: images/hero.jpg, images/shop1.jpg, images/shop2.jpg, images/gift1.jpg, images/gift2.jpg
+  3) Update phone, email and map iframe src in the Contact section.
+  4) This is a static front-end-only page. To actually send contact messages, connect the form to a backend or change to a mailto: link.
+--><!doctype html>
+
+<html lang="hi">
+<head>
+  
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Barhi Cyber & Gift House — Home</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    
+    :root{--accent:#0d6efd;--dark:#0b1220;--muted:#6b7280;--bg:#f8fafc}
+    *{box-sizing:border-box}
+    body{font-family:'Poppins',sans-serif;margin:0;background:var(--bg);color:var(--dark);line-height:1.4}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    .header{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
+    .logo{display:flex;align-items:center;gap:12px}
+    .logo .mark{width:48px;height:48px;border-radius:8px;background:linear-gradient(135deg,var(--accent),#7dd3fc);display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+    nav ul{display:flex;gap:18px;list-style:none;padding:0;margin:0}
+    nav a{text-decoration:none;color:var(--dark);font-weight:600}
+    .cta{background:var(--accent);color:white;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600}
+    .mobile-toggle{display:none}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;padding:36px 0}
+    .hero-card{background:white;padding:26px;border-radius:16px;box-shadow:0 6px 18px rgba(16,24,40,0.06)}
+    .hero .title{font-size:28px;margin:0 0 10px}
+    .hero .subtitle{color:var(--muted);margin-bottom:18px}
+    .features{display:flex;gap:12px;flex-wrap:wrap}
+    .feature{background:#fff;padding:14px;border-radius:12px;display:flex;gap:12px;align-items:center;min-width:180px;box-shadow:0 6px 18px rgba(16,24,40,0.04)}
+    .services{padding:30px 0}
+    .services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+    .service-card{background:white;padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(16,24,40,0.04)}
+    .gallery{padding:20px 0}
+    .gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+    .gallery-grid img{width:100%;height:150px;object-fit:cover;border-radius:8px;cursor:pointer}
+    .contact{background:linear-gradient(180deg,#fff,#f8f9fc);padding:24px;border-radius:12px;margin-top:18px}
+    .footer{padding:24px 0;color:var(--muted);font-size:14px;text-align:center}
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr;gap:16px}
+      nav ul{display:none}
+      .mobile-toggle{display:block}
+    }
+  </style>
+  <head>
+  <style>
+    
+  body {
+    background: linear-gradient(135deg, #a9e4f3, #d0eaff);
+  }
+    
+
+    header {
+      text-align: center;   /* sab center me aa jayega */
+    }
+
+    .logo {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .logo img {
+      margin-bottom: 1px;   /* image aur text ke beech gap */
+    }
+    .hero-slider {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  height: 300px; /* apne hisaab se adjust kar sakte ho */
+}
+
+.hero-slider img {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+}
+
+.hero-slider img.active {
+  opacity: 1;
+}
+
+
+    .navbar ul {
+      list-style: none;
+      padding: 0;
+      margin-top: 10px;
+      display: flex;
+      justify-content: center;
+      gap: 25px; /* links ke beech ka gap */
+    }
+
+    .navbar ul li a {
+      text-decoration: none;
+      font-weight: 600;
+      color: #d83d3d;/* home about services ka color change  */
+    }
+  </style>
+</head>
+</head>
+<body>
+  <header class="container header">
+    <div class="logo">
+      <img src="logo shop.jpeg" style="height:80px; width: 80px;0;border-radius:50%; object-fit:cover;"> 
+      
+</div>
+        <div style="font-weight:700">Barhi Cyber & Gift House</div>
+        <div style="font-size:15px;color:var(--muted)">Barhi chowk, Keoti,Darbhanga</div>
+        
+      </div>
+    </div>
+    <div class="navbar"> 
+      <ul>
+        <button class="mobile-toggle" aria-label="menu" onclick="toggleNav()">☰</button>
+        <li><a href="#home">Home</a></li>
+        
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+   <!-- Call Now Button -->
+  <a href="tel:7250893929" class="cta">📞 Call Now</a>
+</div>
+    
+  </header>  <main class="container">
+    <section id="home" class="hero">
+      <div class="hero-card">
+        <h1 class="title">Barhi Cyber & Gift House<br><span style="color:var(--accent)">Aapka one-stop digital & gift solution</span></h1>
+        <p class="subtitle">Printing, scanning, online form filling, cyber services, mobile recharge aur pyare gift items—sab ek hi jagah.</p>
+        <div style="display:flex;gap:12px;margin-bottom:16px">
+          <a class="cta" href="#services">Our Services</a>
+          <a style="padding:10px 14px;border-radius:10px;border:1px solid #94a4c4;text-decoration:none;font-weight:600" href="#gallery">Gallery</a>
+        </div>
+        <div class="features">
+          <div class="feature">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M5 12h14" stroke="#0d6efd" stroke-width="2" stroke-linecap="round"/></svg>
+            <div>
+              <div style="font-weight:700">Fast Prints</div>
+              <div style="font-size:13px;color:var(--muted)">A4, A3, lamination</div>
+            </div>
+          </div>
+          <div class="feature">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#0d6efd" stroke-width="2"/></svg>
+            <div>
+              <div style="font-weight:700">Online Forms</div>
+              <div style="font-size:13px;color:var(--muted)">College, govt & job forms</div>
+            </div>
+          </div>
+          <div class="feature">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M4 12h16" stroke="#0d6efd" stroke-width="2" stroke-linecap="round"/></svg>
+            <div>
+              <div style="font-weight:700">Gift Items</div>
+              <div style="font-size:13px;color:var(--muted)">Customized & ready-made</div>
+              
+            </div>
+          </div>
+        </div>
+      </div><!-- Right column: banner / image -->
+  <div style="border-radius:16px;overflow:hidden">
+    <!-- Replace 'images/hero.jpg' with your actual shop photo -->
+    <!-- Right column: banner / image -->
+<div class="hero-slider">
+  <img src="shop pic.jpeg" class="slide active">
+  <img src="BANNER 1.jpeg" class="slide">
+  <img src="BANNER 2.jpeg" class="slide">
+  <img src="BANNER 3.jpeg" class="slide">
+</div>
+        <div style="font: size 25px;px">Open: Mon-Sat • 9:30 AM — 8:30 PM</div>
+         <div style="font: size 30px;px">Barhi cyber & Gifts House</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="container services">
+  <h2 style="margin-top:6px">Our Services</h2>
+  <p style="color:var(--muted);margin-top:4px">Complete range of cyber and gift services — reliable & affordable.</p>
+
+  <div class="services-grid" style="margin-top:16px">
+    <div class="service-card">
+      <h3>Cyber Café</h3>
+      <p style="color:var(--muted);font-size:14px">Internet access, typing, email, scans & printing.</p>
+    </div>
+    <div class="service-card">
+      <h3>Printing & Scanning</h3>
+      <p style="color:var(--muted);font-size:14px">Black & white, color prints, ID cards, lamination.</p>
+    </div>
+    <div class="service-card">
+      <h3>Online Form Filling</h3>
+      <p style="color:var(--muted);font-size:14px">College, government & recruitment forms handled end-to-end.</p>
+    </div>
+    <div class="service-card">
+      <h3>Gifts & Customization</h3>
+      <p style="color:var(--muted);font-size:14px">Personalized mugs, greeting cards, wrapping & more.</p>
+    </div>
+    <div class="service-card">
+      <h3>Mobile Recharge</h3>
+      <p style="color:var(--muted);font-size:14px">Prepaid, postpaid top-ups & DTH recharges.</p>
+    </div>
+    <div class="service-card">
+      <h3>Laminating / Binding</h3>
+      <p style="color:var(--muted);font-size:14px">Quick lamination & document binding services.</p>
+    </div>
+    <div class="service-card">
+      <h3>All CSC services</h3>
+      <p style="color:var(--muted);font-size:14px">Adhar,Pan Card banking & other...</p>
+    </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="gallery" class="container gallery">
+  <h2>Gallery</h2>
+  <p style="color:var(--muted)">Shop photos & sample gift items. Click to enlarge.</p>
+  <div class="gallery-grid" style="margin-top:12px">
+    <img src="image 1.jpeg" alt="Shop photo 1" onclick="openLightbox(this)">
+    <img src="image 2.jpeg" alt="Shop photo 2" onclick="openLightbox(this)">
+    <img src="image 4.jpeg" alt="Gift item 1" onclick="openLightbox(this)">
+    <img src="image 5.jpeg" alt="Gift item 2" onclick="openLightbox(this)">
+  </div>
+</section>
+
+<section id="contact" class="container contact">
+  <h2>Contact & Location</h2>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:12px">
+    <div>
+      <p style="margin:6px 0"><strong>Address:</strong> Barhi chowk,Keoti, Darbhanga - 846005 </p>
+      <p style="margin:6px 0"><strong>Phone:</strong> +91‑7250893929, 9172897435</p>
+      <p style="margin:6px 0"><strong>Open:</strong> Mon–Sat: 9:30 AM — 8:30 PM</p>
+      <p style="margin:6px 0"><strong>Email:</strong> barhicyber@gmail.com</p>
+      <!-- Embed Google Map (replace src with your map embed) -->
+      <div style="margin-top:10px;border-radius:8px;overflow:hidden">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!..." width="100%" height="220" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+      </div>
+    </div>
+    <div>
+      <form id="contactForm" onsubmit="handleContact(event)">
+        <div style="display:flex;gap:8px;margin-bottom:8px">
+          <input name="name" placeholder="Name" required style="flex:1;padding:10px;border-radius:8px;border:1px solid #e6e9ef">
+          <input name="phone" placeholder="Phone" required style="width:140px;padding:10px;border-radius:8px;border:1px solid #e6e9ef">
+        </div>
+        <input name="email" placeholder="Email (optional)" style="width:100%;padding:10px;border-radius:8px;border:1px solid #e6e9ef;margin-bottom:8px">
+        <textarea name="message" placeholder="Message / Service needed" required style="width:100%;padding:12px;border-radius:8px;border:1px solid #e6e9ef;margin-bottom:8px"></textarea>
+        <button class="cta" type="submit" style="width:100%">Send Message</button>
+        <p id="formMsg" style="color:green;display:none;margin-top:8px">Message sent (simulated). Replace with backend to actually send.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="container footer">
+  <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
+    <div><strong>Barhi Cyber & Gift House</strong> —</div>
+    <div style="color:var(--muted)">Made with ❤️ intekhab</div>
+  </div>
+</footer>
+
+
+  </main>  <script>  //JAVA CODE START
+    function toggleNav(){
+      var ul = document.querySelector('nav ul');
+      ul.style.display = ul.style.display === 'flex' ? 'none' : 'flex';
+    }
+    function openLightbox(img){
+      var src = img.src;
+      var overlay = document.createElement('div');
+      overlay.style.position='fixed';overlay.style.left=0;overlay.style.top=0;overlay.style.right=0;overlay.style.bottom=0;overlay.style.background='rgba(0,0,0,0.8)';overlay.style.display='flex';overlay.style.alignItems='center';overlay.style.justifyContent='center';overlay.style.zIndex=9999;
+      var im = document.createElement('img');
+      im.src = src;im.style.maxWidth='90%';im.style.maxHeight='90%';im.style.borderRadius='10px';
+      overlay.appendChild(im);
+      overlay.onclick = function(){document.body.removeChild(overlay)};
+      document.body.appendChild(overlay);
+    }
+    function handleContact(e){
+      e.preventDefault();
+      var form = e.target;
+      var name = form.name.value;
+      var phone = form.phone.value;
+      var email = form.email.value;
+      var msgEl = document.getElementById('formMsg');
+      msgEl.style.display='block';
+      msgEl.textContent = 'Thank you, '+name+'. Message received (simulated). Contact: '+phone;
+      form.reset();
+      // NOTE: replace this client-side simulation with an actual backend or mailto: if needed.
+    }
+    // Hero image slider
+let slides = document.querySelectorAll('.hero-slider .slide');
+let index = 0;
+
+function showSlide() {
+  slides.forEach((s, i) => s.classList.toggle('active', i === index));
+  index = (index + 1) % slides.length;
+}
+
+setInterval(showSlide, 3000); // har 3 second me image change hogi
+  </script></body>
+</html>
